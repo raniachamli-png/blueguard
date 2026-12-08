@@ -1,0 +1,1 @@
+"""Chargement transactionnel dans PostgreSQL."""
